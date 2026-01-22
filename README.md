@@ -1,83 +1,89 @@
-# Hi, I’m Sigit Dwiantoro 👋
-**Business-Oriented Data Analyst | Management Economics Background**
+# Sigit Dwiantoro
+**Business Intelligence & Data Analyst | Manufacturing Domain → Financial & Risk Analytics**
 
 ---
 
-## 👤 About Me
-I am a **Business-Oriented Data Analyst** with a strong background in **Management Economics (GPA 3.81)**.  
-I focus on transforming data into **actionable business insights** that support decision-making in sales, marketing, and operational strategy.
+## 👋 About
+I am a **Business-Oriented Data Analyst** with a strong academic foundation in **Management Economics (GPA 3.81)** and hands-on exposure to **manufacturing operations**.
 
-My analytical approach emphasizes **business impact**, not just visualization or exploratory analysis.
+My professional background in an industrial environment shaped a pragmatic analytical mindset:  
+data is valuable only when it supports **operational stability, financial sustainability, and strategic decision-making**.
+
+I specialize in **Business Intelligence and decision-support analytics**, translating raw operational and financial data into **actionable insights** for management, finance teams, and business stakeholders.
+
+Currently, I am intentionally expanding my portfolio toward **financial and risk analytics**, including **credit risk, cashflow exposure, and capital market analysis**, while maintaining a strong BI foundation.
 
 ---
 
-## 🎯 Career Focus
-- Entry–Junior **Data Analyst / Business Data Analyst**
-- Business & sales analytics
-- Revenue optimization and promotion strategy
-- Decision-support analytics
+## 🎯 Professional Focus
+- Business Intelligence & Data Analytics
+- Operational & Financial Performance Analysis
+- Risk-Aware Decision Support
+- Capital Allocation & Market Risk Analytics (portfolio direction)
 
 📍 Open to **remote, on-site, and international opportunities**
 
 ---
 
-## 🛠 Technical Skills
-**Programming & Analysis**
-- Python
-- Pandas, NumPy
+## 🧠 Core Competencies
+
+### Analytics & Programming
+- Python (Pandas, NumPy)
+- SQL (analytical querying & business metrics)
 - Exploratory Data Analysis (EDA)
 
-**Visualization**
+### Visualization & BI
+- Power BI (executive dashboards)
 - Matplotlib
 
-**Business Analytics**
-- Sales & revenue analysis
-- Trend and pattern analysis
-- Business insight & recommendation
-
-**Tools**
-- Google Colab
-- GitHub
-- CSV-based datasets
+### Business & Financial Analytics
+- Revenue & sales performance analysis
+- Asset lifecycle & efficiency analysis
+- Credit risk & cashflow exposure analysis
+- Strategic KPI design for decision-making
 
 ---
 
-## 📌 Featured Projects
-### ☕ Revenue Optimization Analysis — Coffee Shop
-**Business-driven sales analysis using transaction-level data**
+## 📂 Selected Portfolio Projects
 
-- Identified top revenue-driving menu items
-- Analyzed peak sales periods
-- Delivered promotion and bundling recommendations
-
-🔗 Repository:  
-https://github.com/sigit48/coffee-shop-sales-analysis
+### ☕ Coffee Shop Revenue Optimization
+**Sales analytics to support promotion and revenue strategy**
+- Product-level revenue contribution
+- Peak sales timing analysis
+- Promotion & bundling recommendations  
+🔗 https://github.com/sigit48/coffee-shop-sales-analysis
 
 ---
 
-### 📊 Coffee Sales Promotion Strategy — Capstone Project
-**IBM SkillBuild Data Analyst Capstone | Kafe Sanjaya**
-
-- Sales and temporal analysis (March–June 2024)
-- Payment behavior insights (cashless vs non-cashless)
-- Data-driven promotion strategy recommendations
-
-🔗 Repository:  
-https://github.com/sigit48/Capstone_Project
+### 🏭 Corporate Strategy & Business Analytics
+**Asset lifecycle, capital efficiency, and market structure analysis**
+- Asset age exposure and modernization risk
+- ROA vs lifecycle trade-off
+- Corporate longevity & market power evaluation  
+🔗 https://github.com/sigit48/corporate-strategy-and-business-analytics
 
 ---
 
-## 📈 What I Bring to a Team
-- Strong **business understanding** from economics background
-- Structured and clean analytical workflow
-- Ability to communicate insights to non-technical stakeholders
-- High learning discipline and consistency
+### 💰 Manufacturing Credit Risk & Cashflow Analytics
+**Accounts receivable exposure and dependency risk analysis**
+- Customer concentration risk
+- AR aging and overdue exposure
+- Executive-level financial risk insights  
+🔗 https://github.com/sigit48/financial-analysis
 
 ---
 
-## 📫 Let’s Connect
+## 📈 What I Bring
+- Strong **business context awareness** from manufacturing experience
+- Structured, hypothesis-driven analytical thinking
+- Ability to communicate insights in **executive and non-technical language**
+- High discipline in learning, documentation, and portfolio development
+
+---
+
+## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/sigit-dwiantoro  
 - GitHub: https://github.com/sigit48
 
 ---
-*“Turning data into decisions.”*
+*Turning data into decisions — grounded in business reality and risk awareness.*
